@@ -16,7 +16,7 @@ Fun anecdote: This is from a paper funded by Microsoft which explores how the Ni
 
 More pin pictures:
 
-![iPod Tx and ground](https://cdn.discordapp.com/attachments/254395191656448001/883790251947094046/IMG_20210904_191329.jpg)
+![iPod Tx and ground](https://media.discordapp.net/attachments/254395191656448001/883790251947094046/IMG_20210904_191329.jpg?width=499&height=666)
 
 ![iPod Rx](https://media.discordapp.net/attachments/254395191656448001/883790252676890684/IMG_20210904_191343.jpg?width=499&height=666)
 

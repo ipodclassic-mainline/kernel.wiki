@@ -13,7 +13,9 @@ This might be out of date.
 Right now the iPod boots and dumps kernel logs via the UART port on the 30-pin connector. The timer driver doesn't seem to work properly yet so the kernel gets stuck shortly after initialising the timer whilst waiting for the first tick.
 
 In order to test / work on this project you will need a UART adapter like shown:
-![Picture of iPod classic with UART adapter](https://media.discordapp.net/attachments/624721979358052373/883748020267671592/unknown.png?width=888&height=666)
+![Picture of iPod classic with UART adapter](https://media.discordapp.net/attachments/624721979358052373/883748020267671592/unknown.png?width=444)
+
+See [Building-a-UART-adapter](https://github.com/ipodclassic-mainline/kernel/wiki/Building-a-UART-adapter)
 
 ## Building
 

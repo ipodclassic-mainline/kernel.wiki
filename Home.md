@@ -14,7 +14,7 @@ Right now the iPod boots and dumps kernel logs via the UART port on the 30-pin c
 
 In order to test / work on this project you will need a UART adapter like shown: <img src="https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/ipod-adapter-attached.png" width=600></img>
 
-See [Building-a-UART-adapter](https://github.com/ipodclassic-mainline/kernel/wiki/Building-a-UART-adapter)
+See [Building a UART adapter](https://github.com/ipodclassic-mainline/kernel/wiki/Building-a-UART-adapter)
 
 ## Building
 

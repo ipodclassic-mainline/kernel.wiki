@@ -10,7 +10,7 @@ The iPod classic uses 3.3v UART @ 115200 so make sure your UART<->USB adapter su
 
 ## The pinouts
 
-![iPod 30 pin UART pinout](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fc8f884c-3433-4cec-bd9c-529245f747c1/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210904%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210904T162358Z&X-Amz-Expires=86400&X-Amz-Signature=41d50b33d77ecc6e472a2cb3f7ee1cee3f8c9bce4f943f4b33ea68c47c7dc32c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![iPod 30 pin UART pinout](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/30pin-connector-pinout.jpeg)
 
 Fun anecdote: This is from a paper funded by Microsoft which explores how the Nike+iPod could be used by stalkers, they reverse engineered the protocol and explained how an iPod running Linux (iPod linux used to be a thing yknow) could be used in combination with one of these to easily track when someone comes/goes from a place... Fun!
 

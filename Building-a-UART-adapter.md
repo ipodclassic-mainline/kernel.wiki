@@ -16,8 +16,12 @@ Fun anecdote: This is from a paper funded by Microsoft which explores how the Ni
 
 More pin pictures:
 
+The back of the connector has the iPod Tx (used for sending data from the iPod to your host) and ground
+
 ![iPod Tx and ground](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/closeup-connector-back.jpeg)
+
+The front of the connector has the iPod Rx.
 
 ![iPod Rx](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/closeup-connector-front.jpg)
 
-Take care to note the adapter orientation, someone should make this section more detailed.
+Take care to note the adapter orientation, this is a pretty visual process...

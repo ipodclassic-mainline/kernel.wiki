@@ -16,8 +16,8 @@ Fun anecdote: This is from a paper funded by Microsoft which explores how the Ni
 
 More pin pictures:
 
-![iPod Tx and ground](https://media.discordapp.net/attachments/254395191656448001/883790251947094046/IMG_20210904_191329.jpg?width=499&height=666)
+![iPod Tx and ground](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/closeup-connector-back.jpeg)
 
-![iPod Rx](https://media.discordapp.net/attachments/254395191656448001/883790252676890684/IMG_20210904_191343.jpg?width=499&height=666)
+![iPod Rx](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/closeup-connector-front.jpg)
 
 Take care to note the adapter orientation, someone should make this section more detailed.

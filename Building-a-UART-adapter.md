@@ -16,7 +16,7 @@ Fun anecdote: This is from a paper funded by Microsoft which explores how the Ni
 
 More pin pictures:
 
-The back of the connector has the iPod Tx (used for sending data from the iPod to your host) and ground
+The back of the connector has the iPod Tx (used for sending data from the iPod to your host) and ground. Please forgive my terrible soldering job!
 
 ![iPod Tx and ground](https://raw.githubusercontent.com/ipodclassic-mainline/Resources/main/closeup-connector-back.jpeg)
 
